@@ -226,7 +226,7 @@ const AppSidebar: React.FC = () => {
     type: "main" | "support" | "others";
     index: number;
   } | null>(null);
-  const [subMenuHeight, setSubMenuHeight] = useState<Record<string, number>>(
+  const [, setSubMenuHeight]  = useState<Record<string, number>>(
     {}
   );
   const subMenuRefs = useRef<Record<string, HTMLDivElement | null>>({});
